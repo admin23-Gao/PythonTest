@@ -1,2 +1,3 @@
-# PythonTest
-Python Repository Test
+#gittest
+pip3 inatall -r requirements.txt
+python3 main.py

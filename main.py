@@ -1,0 +1,5 @@
+# !/urs/bin/env python3
+def main():
+    print("test good")
+if __name__=="__main__":
+    main()
