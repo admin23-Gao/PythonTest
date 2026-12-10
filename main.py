@@ -3,3 +3,4 @@ def main():
     print("test good")
 if __name__=="__main__":
     main()
+print("test 2")
